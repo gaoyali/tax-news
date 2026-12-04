@@ -1,17 +1,17 @@
 {
  "changed": true,
  "guarded": false,
- "target_date": "2026-12-04",
+ "target_date": "2026-12-05",
  "status": "ok",
  "runner": "GitHub Actions 云端定时",
- "fetched_at": "2026-12-04 13:41:32",
+ "fetched_at": "2026-12-05 04:33:31",
  "today": 0,
- "recent": 7,
- "hotspots": 1,
+ "recent": 3,
+ "hotspots": 3,
  "sources_ok": 7,
  "sources_total": 9,
  "media_ok": 4,
  "media_total": 5,
- "elapsed": 134.9,
+ "elapsed": 43.5,
  "fallback_reason": ""
 }
