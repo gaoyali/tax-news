@@ -4,14 +4,14 @@
  "target_date": "2026-12-19",
  "status": "ok",
  "runner": "GitHub Actions 云端定时",
- "fetched_at": "2026-12-19 12:38:28",
+ "fetched_at": "2026-12-19 18:25:25",
  "today": 0,
- "recent": 22,
- "hotspots": 2,
+ "recent": 19,
+ "hotspots": 3,
  "sources_ok": 7,
  "sources_total": 9,
  "media_ok": 4,
  "media_total": 5,
- "elapsed": 71.3,
+ "elapsed": 78.6,
  "fallback_reason": ""
 }
